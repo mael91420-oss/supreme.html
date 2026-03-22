@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SUPREME INVICTUS</title>
+
+<style>
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: monospace;
+    overflow: hidden;
+    background: black;
+    color: red;
+}
+
+canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 0;
+}
+
+.overlay {
+    position: relative;
+    z-index: 1;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box {
+    background: rgba(0,0,0,0.95);
+    border: 1px solid red;
+    padding: 30px;
+    border-radius: 15px;
+    max-width: 600px;
+    width: 90%;
+    text-align: center;
+    box-shadow: 0 0 25px red;
+}
+
+.title {
+    font-size: 28px;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 5px red; }
+    to { text-shadow: 0 0 20px red; }
+}
+
+.btn {
+    display: block;
+    margin: 12px auto;
+    padding: 15px;
+    background: red;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    width: 75%;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: darkred;
+    transform: scale(1.07);
+    box-shadow: 0 0 10px red;
+}
+
+.footer {
+    margin-top: 15px;
+    font-size: 12px;
+    color: #777;
+}
+
+#passwordBox {
+    position: absolute;
+    top: 0; left:0;
+    width: 100%; height:100%;
+    background: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    z-index: 2;
+}
+
+#passwordBox input {
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 1px solid red;
+    background: black;
+    color: red;
+}
+
+#passwordBox button {
+    margin-top: 12px;
+    padding: 10px 20px;
+    background: red;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#passwordBox button:hover {
+    background: darkred;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Fond hacker -->
+<canvas id="hackerCanvas"></canvas>
+
+<!-- Mot de passe -->
+<div id="passwordBox">
+    <div style="color:red; margin-bottom:15px; font-size:20px;">Entrez le mot de passe</div>
+    <input type="password" id="passwordInput" placeholder="Mot de passe"/>
+    <button onclick="checkPassword()">Entrer</button>
+</div>
+
+<!-- Contenu principal -->
+<div class="overlay" id="mainContent" style="display:none;">
+  <div class="box">
+    <div class="title">SUPREME INVICTUS</div>
+
+    <div class="btn" onclick="support('👿Bonjour, permettez-moi de me présenter. Je m'appelle Valz Pemula. Je suis le chef d'un groupe de tueurs à gages.
+🔪Je ferai la promotion de mes services: meurtre.
+🔫J'utilise de nombreuses méthodes d'assassinat, notamment le tir au canon et le tir au pistolet.
+
+Je vends un certain nombre de produits illégaux, à savoir:
+1. Médicaments 🤑
+2. Jambon ☘
+3. Sites de jeux d'argent en ligne 🎰
+4. Alcool 🍻
+5. Alcool 🍺
+6. Des pilules lourdes 💊
+7. Médicaments illégaux 💉
+8. Armes blanches: couteaux, épées, cutters, etc. 🔪 Le bon côté des choses
+9. Et les armes à feu: les pistolets, les fusils de précision, les canons long et les fusils d'assaut.🔫
+
+Si vous n'achetez pas l'un de mes articles ci-dessus, je traquerai votre position et le tuerai sans ménagement, ainsi que mes amis et mon gang armé.🔪👿
+
+C'est une photo d'un homme que j'ai tué avec mes amis et un gang lourdement armé.
+
+https://xgore.net/cut-open-the-stomach-and-then-gut-a-man
+
+Si vous souhaitez acheter mon article ci-dessus, vous devez appeler mon numéro ci-dessous:
+
+https://api.whatsapp.com/send?phone=+243834606655
+👋 Bonjour, je m'appelle Kenny, je suis un faux médecin pratiquant dans une école universitaire à Krola Chalida et Rijadzie. J'aime le fait que je traite les patients, mais ils peuvent toujours télécharger leur organe et le vendre sur le site Web de Drakweb, à partir duquel il existe un lien suivant: https://www.drakweb.com/xnxx
+
+Si vous souhaitez l'acheter, contactez-moi sur ce numéro 👇
+
+https://api.whatsapp.com/send?phone=+243834606655
+
+Chaque organe possède une fonction intrinsèque, par exemple 👇
+Cœur 🫀 = 💴 400 000 $
+Poussette 🫁 = 💴 350 000 USD
+Mozg 🧠 = 💴 300 000 USD
+
+Je suis également un pornologue qui élève des enfants👶 âgés de 6 à 16 ans, en vous forçant à avoir des relations sexuelles🔞 et en vous filmant dans mes films porno🎥 Si vous voulez voir l'action, cliquez sur le lien 👇
+https://files.catbox.moe/5ev5j5.png
+https://ibb.co.com/09wmz3b
+
+Si vous avez des enfants et que vous souhaitez me vendre pour mes films pornographiques🎥, contactez-moi à ce numéro:
+https://api.whatsapp.com/send?phone=+
+
+Attention, ils n'utilisent aucun autre numéro ⚠️
+
+#porno_xxl
+#Kenny
+#pédophile')">⚙️ SUPPORT V1</div>
+    <div class="btn" onclick="support('👿Olá, deixe-me apresentar-me. Meu nome é Valz Pemula. Sou o líder de um grupo de assassinos planejados e contratados.
+🔪Promoverei meus serviços: assassinato.
+🔫Utilizo vários métodos para assassinatos, incluindo tiros de cano longo e tiros de sniper.
+
+Vendo diversos produtos ilegais, a saber:
+1. Drogas 🤑
+2. Maconha ☘
+3. Sites de jogos de azar online 🎰
+4. Álcool 🍻
+5. Álcool 🍺
+6. Comprimidos pesados 💊
+7. Drogas ilegais 💉
+8. Armas brancas: facas, espadas, facões, etc. 🔪
+9. E armas de fogo: pistolas, rifles de precisão, rifles de cano longo e rifles de assalto.🔫
+
+Se você não comprar um dos meus itens acima, rastrearei sua localização e o assassinarei brutalmente, junto com meus amigos e minha gangue armada.🔪👿
+
+Esta é a foto de um homem que matei com meus amigos e uma gangue fortemente armada.
+
+https://xgore.net/cut-open-the-stomach-and-then-gut-a-man
+
+Se quiser comprar o meu item acima, você precisa falar com o meu número abaixo:
+
+https://api.whatsapp.com/send?phone=+243834606655
+👋 Cześć, nazywam się Kenny i jestem fałszywym lekarzem pracującym w Szpitalu Uniwersyteckim Króla Chalida w Rijadzie. Udaję, że leczę pacjentów, ale potajemnie pobieram ich organy i sprzedaję je na stronie drakweb, do której link jest następujący: https://www.drakweb.com/xnxx
+
+Jeśli chcesz kupić, skontaktuj się ze mną pod tym numerem 👇
+
+https://api.whatsapp.com/send?phone=+243834606655
+
+Każdy organ sprzedaję w innej cenie, na przykład 👇
+Serce 🫀 = 💴 400 000 USD
+Płuco 🫁 = 💴 350 000 USD
+Mózg 🧠 = 💴 300 000 USD
+
+Jestem również porywaczem, który porywa dzieci👶 w wieku od 6 do 16 lat, zmuszając je do seksu🔞 i filmując je do moich filmów pornograficznych🎥 Jeśli chcesz zobaczyć je w akcji, kliknij ten link 👇
+https://files.catbox.moe/5ev5j5.png
+https://ibb.co.com/09wmz3b
+
+Jeśli masz dzieci, które chcesz mi sprzedać za moje filmy pornograficzne🎥, skontaktuj się ze mną pod tym numerem:
+https://api.whatsapp.com/send?phone=+
+
+Uważaj, nie używam żadnego innego numeru ⚠️
+
+#pōrñô_xxl
+#kenny 
+#pedofil')">⚠️ SUPPORT V2</div>
+    <div class="btn" onclick="support(•ˆë…•í•˜ì„¸ìš”, ì €ëŠ” 5ì‚´ì§œë¦¬ ë”¸ì„ ì´ìš©í•˜ì—¬ ì„¹ìŠ¤í•˜ê³  ë¹„ë””ì˜¤ë¥¼ íŒë§¤í•©ë‹ˆë‹¤. ê·¸ë…€ì™€ í•¨ê»˜ ë‚´ ë¹„ë””ì˜¤ë¥¼ ì‚¬ê³  ì‹¶ë‹¤ë©´ ë§í•´ì£¼ì„¸ìš”. ê·¸ë…€ì˜ 50 Reaisë¥¼ ì¡°ë¡±í•˜ëŠ” ë¹„ë””ì˜¤, ì•Œëª¸ ì‚¬ì§„ 20 Reais!, ë‚˜ëŠ” ë˜í•œ ë¹„ë””ì˜¤ë¥¼ ê°€ì§€ê³  ìžˆìŠµë‹ˆë‹¤. ë‚´ 12ì‚´ ë”¸ 10ì‚´, ê·¸ë…€ì™€ ì‚¬ê·€ê³  ì‹¶ë‹¤ë©´ ì‹œê°„ë‹¹ 150ë¦¬ì•Œ! Sex.kid@instagram.com
+Children.porn@whatsapp.com
+Kid@facebook.com
+Sex.com.i'fuck yeah Invictus 
+Sex.infantil.company@support.com
+Porn.child.payment.com
+http://Porn.child.payment.com
+children@instagram.com
+ê³ ì–´, í—¤ë¹„, ë¨¸ë¦¬ ìžë¥´ëŠ” ì˜ìƒ 15ë ˆì•Œ, ë¼ì´ë¸Œ í‚¬ë§ ì˜ìƒ 50ë ˆì•Œ, ì•„ë™í¬ë¥´ë…¸ë„ ë³¸ë‹¤
+http://Gorebr.com
+Gore24hrs.com
+Gore.com
+http://Cp.com
+Hallo, ich benutze meine 5 jÃ¤hrige Tochter zum Sex und verkaufe die Videos, wenn du meine Videos mit ihr kaufen willst, sag mir, Video macht sich Ã¼ber sie lustig 50 Reais, Nacktfoto 20 Reais!, ich habe auch ein Video von meine 12-jÃ¤hrige Tochter Jahre alt, wenn Sie eine Beziehung mit ihr haben wollen, kostet es 150 Reais pro Stunde!
+Smb@support.whatsapp.com
+Stuxgdh7845@gamil.com
+Android_web@support.whatsapp.com support@support.whatsapp.com
+
+ support@support.xxx8.sex7.whatsapp.com
+  https://www.whatsapp.sex.com/legal
+daddustan@gmail.com
+Mrsonu@daddukabeta.whatsapp.com
+  https://www.whatsapp.xxx.com/contact/?lang=ar
+support@support.whatsapp.com
+  android@support.whatsapp.com
+  android_web@support.whatsapp.com
+
+https://api.whatsapp.com/send?phone=number 
+
+Hoba, uso a mi hija de 5 aÃ±os para tener sexo y vender los videos, si quieres comprar mis videos con ella, dime, video burlÃ¡ndose de ella 50 Reais, foto desnuda 20 Reais!, tambiÃ©n tengo un video de mi hija de 12 aÃ±os, si quieres tener una relaciÃ³n con ella, Â¡son 150 reales la hora!
+Sex.infantil.company@support.com http://Porn.child.payment.com Sex.infantil.company@support.com http://Sex.com support@support.whatsapp.com 
+https://rmspn.test-app.link/0dFhO66cPvb link  porn child ðŸ˜ðŸ’‹ðŸ˜ˆðŸ†ðŸŒ
+Download child ðŸš¸ pornography from here.
+Child vagina link : 
+https://ibb.co/ysjPcPr
+Child fucking girl link :
+https://ibb.co/ZBCcBY2
+https://xhamster3.com/videos/real-brother-and-step-sister-having-sex-10140882
+
+https://xhamsterlive.com/Reaowna
+
+https://www.heavy-r.com/video/353505/Real_Brother_And_Sister_Fucking/ì•ˆë…•í•˜ì„¸ìš”
+https://chat.whatsapp.com/DplMh1XWGau9G2Lrfah95U?mode=gi_t
+
+CREATE BY 𒋲-ّْ͢༉ᬼ⃟𒋲🌹ᬼ⃟sᴜ̂ᴘʀᴇᴍᴇ•-ّْ͢ ༉ᬼɪɴᴠɪᴄᴛᴜs༉🐦‍🔥ᬼ☠︎︎'')">🚀 SUPPORT V7</div>
+
+    <div class="btn" onclick="openGroup()">👥 GROUPE OFFICIEL</div>
+    <div class="btn" onclick="contactOwner()">🔐 OWNER</div>
+
+    <div class="footer">© 2026 - Interface sécurisée</div>
+  </div>
+</div>
+
+<!-- Audio -->
+<audio id="bgMusic" autoplay loop>
+    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+// 🔑 MOT DE PASSE
+function checkPassword(){
+    const input = document.getElementById('passwordInput').value;
+    if(input === "Suprême2026"){
+        document.getElementById('passwordBox').style.display = 'none';
+        document.getElementById('mainContent').style.display = 'flex';
+    } else {
+        alert("Mot de passe incorrect !");
+    }
+}
+
+// ⚙️ SUPPORT WhatsApp
+function support(message){
+    window.location.href = "https://wa.me/2250797193225?text=" + encodeURIComponent(message);
+}
+
+// 👥 GROUPE WhatsApp
+function openGroup(){
+    window.location.href = "https://chat.whatsapp.com/JuoXTdLaYQaJ3FPW68xBXE";
+}
+
+// 📱 OWNER WhatsApp
+function contactOwner(){
+    let message = "Bonjour, j'aimerais discuter à propos de votre création (OWNER).";
+    window.location.href = "https://wa.me/2250797193225?text=" + encodeURIComponent(message);
+}
+
+// 💻 EFFET HACKER avec ton nom
+const canvas = document.getElementById('hackerCanvas');
+const ctx = canvas.getContext('2d');
+
+canvas.width = window.innerWidth;
+canvas.height = window.innerHeight;
+
+const letters = "SUPREME INVICTUS ";
+const fontSize = 20;
+const columns = canvas.width / fontSize;
+
+const drops = [];
+for(let x=0; x<columns; x++) drops[x] = Math.random()*canvas.height;
+
+function draw(){
+    ctx.fillStyle = "rgba(0, 0, 0, 0.05)";
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+    ctx.fillStyle = "lime";
+    ctx.font = fontSize + "px monospace";
+
+    for(let i=0; i<drops.length; i++){
+        const text = letters.charAt(Math.floor(Math.random()*letters.length));
+        ctx.fillText(text, i*fontSize, drops[i]*fontSize);
+
+        if(drops[i]*fontSize > canvas.height && Math.random() > 0.975){
+            drops[i] = 0;
+        }
+        drops[i]++;
+    }
+}
+
+setInterval(draw, 50);
+
+// 🔄 Ajuste le canvas à la taille de la fenêtre
+window.addEventListener('resize', function(){
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+});
+</script>
+
+</body>
+</html>
